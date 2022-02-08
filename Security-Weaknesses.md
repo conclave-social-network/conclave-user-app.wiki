@@ -1,0 +1,10 @@
+1) if a single entity owns and operate the distribution centers, governments can shut them down or block access to them.
+a) this issue can be mitigated somewhat by building more distribution centers and by moving them around.
+2) if we allow volunteers to operate their own distribution centers, then someone could setup a malicious distribution
+center and mail carrier, such that the distribution center shares the destination addresses of outgoing messages with mail carriers. this would make it possible to determine who was communicating with who (which would be a problem for pro-democracy protestors in totalitarian countries), but not what they
+were saying.
+3) if someone takes over your node (client app), they can impersonate you, compromising your private communications (this weakness is extant in every other secure communication system I know of).
+4) If someone gets access to your device, they will be able to read your posts and messages and see your connections, unless you encrypt them.
+5) You will lose any data that you encrypt if you forget your passphrase.
+6) Once someone else has seen a message, they can keep a record of it. If all else fails, they can simply take a photograph of their screen with a message from you on it. other systems mitigate this somewhat using messages that self-destruct, but there is no way for us to do this since we can't guarantee that a malicious client will honor the self-destruct flag.
+7) If a recipient of a message can prove that a public key linked to your user id created a message, they can prove that you are the originator of the message. A court could subpoena the distribution center for proof that a particular public key is used to encrypt messages sent to a particular ip address, thereby establishing you as the owner of a given public key.
